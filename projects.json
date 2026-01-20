@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "title": "QR Generator",
+    "description": "Aplikasi sederhana untuk menghasilkan kode QR secara instan dari teks atau URL yang dimasukkan pengguna.",
+    "tech": ["HTML", "JavaScript", "Tailwind"],
+    "link": "https://qrcode-generator-yhepra.vercel.app/",
+    "image": "assets/qrcode-generator.png"
+  },
+  {
+    "id": 2,
+    "title": "Portofolio",
+    "description": "Website portofolio profesional yang menampilkan pengalaman kerja dan skill set.",
+    "tech": ["Next.js", "Tailwind CSS"],
+    "link": "https://yoga-hendrapratama.vercel.app/",
+    "image": "assets/portofolio.png"
+  }
+]

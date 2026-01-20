@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProjectHub | My Dev Lab</title>
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom Font (Optional) */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 flex flex-col min-h-screen">
+
+    <!-- Header Section -->
+    <header class="bg-white shadow-sm sticky top-0 z-10">
+        <div class="max-w-6xl mx-auto px-4 py-6">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="text-center md:text-left">
+                    <h1 class="text-3xl font-bold text-indigo-600">ProjectHub <span class="text-gray-400 font-light">| My Dev Lab</span></h1>
+                    <p class="text-gray-500 mt-1">Koleksi eksperimen web dan alat bantu.</p>
+                </div>
+                <div class="mt-4 md:mt-0">
+                    <a href="#" class="text-gray-500 hover:text-indigo-600 mx-2 transition">About</a>
+                    <a href="#" class="text-gray-500 hover:text-indigo-600 mx-2 transition">Contact</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-grow max-w-6xl mx-auto px-4 py-10 w-full">
+        
+        <!-- Section Title -->
+        <div class="mb-8 border-l-4 border-indigo-500 pl-4">
+            <h2 class="text-2xl font-semibold">Daftar Proyek</h2>
+            <p class="text-sm text-gray-500">Proyek terbaru yang telah dikerjakan.</p>
+        </div>
+
+        <!-- Project Container (Grid) -->
+        <!-- Target rendering JavaScript -->
+        <div id="project-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- 
+                Loading State Awal 
+                Ini akan digantikan oleh JavaScript setelah data dimuat.
+            -->
+            <div class="col-span-full text-center py-20 text-gray-400 animate-pulse">
+                Memuat data proyek...
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-gray-200 mt-auto">
+        <div class="max-w-6xl mx-auto px-4 py-6 text-center">
+            <p class="text-gray-500 mb-2">&copy; 2024 ProjectHub. Built with <span class="text-red-400">❤</span> and Tailwind CSS.</p>
+            <div class="space-x-4">
+                <a href="https://github.com/" target="_blank" class="text-gray-400 hover:text-gray-800 transition">GitHub</a>
+                <span class="text-gray-300">|</span>
+                <a href="https://linkedin.com/" target="_blank" class="text-gray-400 hover:text-blue-700 transition">LinkedIn</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Main JavaScript Logic -->
+    <script src="main.js"></script>
+
+</body>
+</html>
